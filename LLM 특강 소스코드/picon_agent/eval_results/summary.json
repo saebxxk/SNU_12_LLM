@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "Approach 1",
+    "error": "1 validation error for GoogleGeocodeValidate\napi_key\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+  },
+  {
+    "mode": "Approach 2a",
+    "error": "1 validation error for GoogleGeocodeValidate\napi_key\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+  },
+  {
+    "mode": "Approach 2b",
+    "error": "1 validation error for GoogleGeocodeValidate\napi_key\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+  },
+  {
+    "mode": "Approach 2",
+    "error": "1 validation error for GoogleGeocodeValidate\napi_key\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+  },
+  {
+    "mode": "Approach 1+2",
+    "error": "1 validation error for GoogleGeocodeValidate\napi_key\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+  }
+]
